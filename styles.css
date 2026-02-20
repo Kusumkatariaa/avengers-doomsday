@@ -1,0 +1,77 @@
+body {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.section-wrapper {
+    background-image: url(./banner.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.heading {
+    color: #fff;
+    font-family: system-ui;
+    font-weight: 900;
+    font-size: 40px;
+}
+
+.sub-text {
+    color: #fff;
+    font-family: system-ui;
+    font-size: 20px;
+}
+
+img.clock {
+    filter: invert(1);
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.clock-container {
+    backdrop-filter: blur(12px);
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    position: relative;
+}
+
+.hands {
+    position: absolute;
+    height: 2%;
+    width: 50%;
+    background: rebeccapurple;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) rotate(-90deg);
+    transform-origin: center left;
+}
+
+#minHand {
+    width: 40%;
+    background: red;
+    z-index: 3;
+}
+
+#hourHand {
+    width: 30%;
+    z-index: 4;
+    background: gold;
+}
+
+.timer_container {
+    color: #fff;
+    font-family: system-ui;
+    font-size: 30px;
+    font-weight: 800;
+}
